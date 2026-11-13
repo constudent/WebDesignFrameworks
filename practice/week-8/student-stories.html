@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Week 8 solution: Compass student stories with reusable classes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Hanken+Grotesk:wght@500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/app.css" />
+  </head>
+  <body class="bg-paper font-sans leading-relaxed text-ink">
+    <!-- Week 8 starter, for the in-class challenge. Compass's three story cards with every style written as utility classes. Headings and paragraphs keep their utilities in the solution too: Compass styles them in a part of its stylesheet this week doesn't cover. Your job is the cards. -->
+    <main
+      id="main"
+      class="mx-auto max-w-5xl space-y-[clamp(1rem,0.8rem+1vw,1.75rem)] px-5 py-[clamp(2rem,1.5rem+2vw,3.5rem)]"
+    >
+      <h1
+        class="font-display text-display leading-[0.98] font-black tracking-[-0.03em] text-balance"
+      >
+        Student stories
+      </h1>
+      <p class="max-w-[66ch] text-pretty">
+        Three students agreed to share what getting support actually looked
+        like, the awkward first email included. Names are their own; they chose
+        what to tell.
+      </p>
+
+      <ul class="card-grid">
+        <li>
+          <article
+            class="group card border-t-green"
+            aria-labelledby="story-aoife"
+          >
+            <div class="card__avatar" aria-hidden="true">
+              <img
+                src="assets/aoife-doodle.png"
+                alt=""
+                width="400"
+                height="322"
+              />
+            </div>
+            <h2 id="story-aoife">Aoife</h2>
+            <p class="person-meta bg-green">Second-year Psychology</p>
+            <blockquote class="border-green">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
+                I thought asking for help meant I was behind. It turned out to
+                be the thing that let me catch up.
+              </p>
+            </blockquote>
+            <p>
+              <a class="card__cta" href="student-stories/aoife.html"
+                >Read Aoife&rsquo;s story</a
+              >
+            </p>
+          </article>
+        </li>
+        <li>
+          <article
+            class="group card border-t-lime"
+            aria-labelledby="story-marcus"
+          >
+            <div class="card__avatar" aria-hidden="true">
+              <img
+                src="assets/marcus-doodle.png"
+                alt=""
+                style="object-position: 88% 22%"
+                width="400"
+                height="271"
+              />
+            </div>
+            <h2 id="story-marcus">Marcus</h2>
+            <p class="person-meta bg-lime">First-year Computer Science</p>
+            <blockquote class="border-lime">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
+                Nobody made me mask. That was new, and it changed how much
+                energy I had left for the actual work.
+              </p>
+            </blockquote>
+            <p>
+              <a class="card__cta" href="student-stories/marcus.html"
+                >Read Marcus&rsquo;s story</a
+              >
+            </p>
+          </article>
+        </li>
+        <li>
+          <article
+            class="group card border-t-pink"
+            aria-labelledby="story-priya"
+          >
+            <div class="card__avatar" aria-hidden="true">
+              <img
+                src="assets/priya-doodle.png"
+                alt=""
+                style="object-position: 18% 20%"
+                width="400"
+                height="231"
+              />
+            </div>
+            <h2 id="story-priya">Priya</h2>
+            <p class="person-meta bg-pink">Final-year Architecture</p>
+            <blockquote class="border-pink">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
+                The accommodations were fine. What helped most was the room
+                where I could just work next to other people.
+              </p>
+            </blockquote>
+            <p>
+              <a class="card__cta" href="student-stories/priya.html"
+                >Read Priya&rsquo;s story</a
+              >
+            </p>
+          </article>
+        </li>
+      </ul>
+
+      <p class="max-w-[66ch] text-pretty">
+        Would you share yours?
+        <a
+          class="font-bold text-link decoration-[0.1em] underline-offset-[0.25em] hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link"
+          href="request-support.html"
+          >Get in touch</a
+        >. There is no pressure, and you can stay anonymous.
+      </p>
+    </main>
+  </body>
+</html>
