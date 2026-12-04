@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Week 8 starter: Compass student stories, utilities only</title>
+    <title>Week 8 solution: Compass student stories with reusable classes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,152 +29,91 @@
         what to tell.
       </p>
 
-      <ul
-        class="grid list-none grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-6 border-t-(length:--rule) border-l-(length:--rule) border-ink p-0"
-      >
-        <li class="flex max-w-none">
+      <ul class="card-grid">
+        <li>
           <article
-            class="group flex flex-1 flex-col gap-2.5 border-t-4 border-r-(length:--rule) border-b-(length:--rule) border-ink border-t-green bg-paper p-6 transition-colors duration-120 focus-within:border-link hover:border-link"
+            class="group card border-t-green"
             aria-labelledby="story-aoife"
           >
-            <div
-              class="mb-1 h-24 w-24 overflow-hidden rounded-full border-(length:--rule) border-ink"
-              aria-hidden="true"
-            >
+            <div class="card__avatar" aria-hidden="true">
               <img
                 src="assets/aoife-doodle.png"
                 alt=""
-                class="h-full w-full object-cover"
                 width="400"
                 height="322"
               />
             </div>
-            <h2
-              id="story-aoife"
-              class="m-0 font-display text-h2 leading-[0.98] font-extrabold tracking-[-0.02em] text-balance"
-            >
-              Aoife
-            </h2>
-            <p
-              class="inline-block rounded-full bg-green px-3 py-1 font-display text-base font-bold text-on-light"
-            >
-              Second-year Psychology
-            </p>
-            <blockquote
-              class="m-0 border-l-(length:--rule) border-green pl-3.5"
-            >
-              <span
-                aria-hidden="true"
-                class="mb-0.5 block font-display text-3xl leading-none font-black text-link"
-                >&ldquo;</span
-              >
-              <p class="max-w-[66ch] text-pretty">
+            <h2 id="story-aoife">Aoife</h2>
+            <p class="person-meta bg-green">Second-year Psychology</p>
+            <blockquote class="border-green">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
                 I thought asking for help meant I was behind. It turned out to
                 be the thing that let me catch up.
               </p>
             </blockquote>
-            <p class="max-w-[66ch] text-pretty">
-              <a
-                class="inline-block font-bold text-link decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-thickness] duration-120 group-focus-within:decoration-[0.18em] group-hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link"
-                href="student-stories/aoife.html"
+            <p>
+              <a class="card__cta" href="student-stories/aoife.html"
                 >Read Aoife&rsquo;s story</a
               >
             </p>
           </article>
         </li>
-        <li class="flex max-w-none">
+        <li>
           <article
-            class="group flex flex-1 flex-col gap-2.5 border-t-4 border-r-(length:--rule) border-b-(length:--rule) border-ink border-t-lime bg-paper p-6 transition-colors duration-120 focus-within:border-link hover:border-link"
+            class="group card border-t-lime"
             aria-labelledby="story-marcus"
           >
-            <div
-              class="mb-1 h-24 w-24 overflow-hidden rounded-full border-(length:--rule) border-ink"
-              aria-hidden="true"
-            >
+            <div class="card__avatar" aria-hidden="true">
               <img
                 src="assets/marcus-doodle.png"
                 alt=""
-                class="h-full w-full object-cover"
                 style="object-position: 88% 22%"
                 width="400"
                 height="271"
               />
             </div>
-            <h2
-              id="story-marcus"
-              class="m-0 font-display text-h2 leading-[0.98] font-extrabold tracking-[-0.02em] text-balance"
-            >
-              Marcus
-            </h2>
-            <p
-              class="inline-block rounded-full bg-lime px-3 py-1 font-display text-base font-bold text-on-light"
-            >
-              First-year Computer Science
-            </p>
-            <blockquote class="m-0 border-l-(length:--rule) border-lime pl-3.5">
-              <span
-                aria-hidden="true"
-                class="mb-0.5 block font-display text-3xl leading-none font-black text-link"
-                >&ldquo;</span
-              >
-              <p class="max-w-[66ch] text-pretty">
+            <h2 id="story-marcus">Marcus</h2>
+            <p class="person-meta bg-lime">First-year Computer Science</p>
+            <blockquote class="border-lime">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
                 Nobody made me mask. That was new, and it changed how much
                 energy I had left for the actual work.
               </p>
             </blockquote>
-            <p class="max-w-[66ch] text-pretty">
-              <a
-                class="inline-block font-bold text-link decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-thickness] duration-120 group-focus-within:decoration-[0.18em] group-hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link"
-                href="student-stories/marcus.html"
+            <p>
+              <a class="card__cta" href="student-stories/marcus.html"
                 >Read Marcus&rsquo;s story</a
               >
             </p>
           </article>
         </li>
-        <li class="flex max-w-none">
+        <li>
           <article
-            class="group flex flex-1 flex-col gap-2.5 border-t-4 border-r-(length:--rule) border-b-(length:--rule) border-ink border-t-pink bg-paper p-6 transition-colors duration-120 focus-within:border-link hover:border-link"
+            class="group card border-t-pink"
             aria-labelledby="story-priya"
           >
-            <div
-              class="mb-1 h-24 w-24 overflow-hidden rounded-full border-(length:--rule) border-ink"
-              aria-hidden="true"
-            >
+            <div class="card__avatar" aria-hidden="true">
               <img
                 src="assets/priya-doodle.png"
                 alt=""
-                class="h-full w-full object-cover"
                 style="object-position: 18% 20%"
                 width="400"
                 height="231"
               />
             </div>
-            <h2
-              id="story-priya"
-              class="m-0 font-display text-h2 leading-[0.98] font-extrabold tracking-[-0.02em] text-balance"
-            >
-              Priya
-            </h2>
-            <p
-              class="inline-block rounded-full bg-pink px-3 py-1 font-display text-base font-bold text-on-light"
-            >
-              Final-year Architecture
-            </p>
-            <blockquote class="m-0 border-l-(length:--rule) border-pink pl-3.5">
-              <span
-                aria-hidden="true"
-                class="mb-0.5 block font-display text-3xl leading-none font-black text-link"
-                >&ldquo;</span
-              >
-              <p class="max-w-[66ch] text-pretty">
+            <h2 id="story-priya">Priya</h2>
+            <p class="person-meta bg-pink">Final-year Architecture</p>
+            <blockquote class="border-pink">
+              <span aria-hidden="true" class="card__quote-mark">&ldquo;</span>
+              <p>
                 The accommodations were fine. What helped most was the room
                 where I could just work next to other people.
               </p>
             </blockquote>
-            <p class="max-w-[66ch] text-pretty">
-              <a
-                class="inline-block font-bold text-link decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-thickness] duration-120 group-focus-within:decoration-[0.18em] group-hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link"
-                href="student-stories/priya.html"
+            <p>
+              <a class="card__cta" href="student-stories/priya.html"
                 >Read Priya&rsquo;s story</a
               >
             </p>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Week 8 practice</title>
+    <title>ElderlyHelper</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,8 +12,19 @@
     />
     <link rel="stylesheet" href="assets/app.css" />
   </head>
-  <body class="bg-paper font-sans leading-relaxed text-ink">
-    <!-- A blank page wired to the same stylesheet as index.html, and to the same watcher: any class you type here is built automatically. Use it for the docs challenge and anything you want to break on purpose, so index.html keeps matching the guided build. -->
-    <main></main>
+  <body class="practice_page">
+    <main>
+      <section class="name_card">
+        <h1>
+          To Get Started<br />
+          Please Enter<br />
+          Your Name:
+        </h1>
+        <div class="name_field">
+          <span class="required" aria-hidden="true">*</span>
+          <input type="text" name="name" aria-label="Your name" required />
+        </div>
+      </section>
+    </main>
   </body>
 </html>

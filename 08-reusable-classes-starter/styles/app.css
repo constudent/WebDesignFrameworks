@@ -40,3 +40,121 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+@layer components {
+  .btn {
+    @apply inline-block cursor-pointer border-(length:--rule) border-ink bg-transparent px-6 py-2.5 font-display font-extrabold text-ink no-underline transition-colors duration-120 hover:border-link hover:bg-ink-deep hover:text-on-dark focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link active:bg-ink motion-reduce:transition-none;
+  }
+}
+
+@layer components {
+  .ring-box {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .card-grid {
+    @apply grid list-none grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-6 border-t-(length:--rule) border-l-(length:--rule) border-ink p-0;
+  }
+
+  .card-grid > li {
+    @apply flex max-w-none;
+  }
+
+  .card {
+    @apply flex flex-1 flex-col gap-2.5 border-t-4 border-r-(length:--rule) border-b-(length:--rule) border-ink bg-paper p-6 transition-colors duration-120 focus-within:border-link hover:border-link;
+  }
+
+  .card h2 {
+    @apply m-0 font-display text-h2 leading-[0.98] font-extrabold tracking-[-0.02em] text-balance;
+  }
+
+  .card__avatar {
+    @apply mb-1 h-24 w-24 overflow-hidden rounded-full border-(length:--rule) border-ink;
+  }
+
+  .card__avatar img {
+    @apply h-full w-full object-cover;
+  }
+
+  .person-meta {
+    @apply inline-block rounded-full px-3 py-1 font-display text-base font-bold text-on-light;
+  }
+
+  .card blockquote {
+    @apply m-0 border-l-(length:--rule) pl-3.5;
+  }
+
+  .card__quote-mark {
+    @apply mb-0.5 block font-display text-3xl leading-none font-black text-link;
+  }
+
+  .card blockquote p {
+    @apply max-w-[66ch] text-pretty;
+  }
+
+  .card > p:last-child {
+    @apply max-w-[66ch] text-pretty;
+  }
+
+  .card__cta {
+    @apply inline-block font-bold text-link decoration-[0.1em] underline-offset-[0.2em] transition-[text-decoration-thickness] duration-120 group-focus-within:decoration-[0.18em] group-hover:decoration-[0.18em] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link;
+  }
+}
+
+@utility ring-demo {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+.practice_page {
+  margin: 0;
+  background: rgb(255, 255, 255);
+  color: #62615f;
+  font-family: Arial, sans-serif;
+}
+
+.practice_page main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name_card {
+  width: 203px;
+  height: 409px;
+  padding: 60px 17px 20px;
+  border-radius: 18px;
+  background: #f5f1ee;
+}
+
+.name_card h1 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.28;
+  font-weight: 700;
+}
+
+.name_field {
+  position: relative;
+  margin-top: 39px;
+}
+
+.name_field input {
+  width: 100%;
+  height: 28px;
+  padding: 3px 6px;
+  border: 1px solid #777;
+  background: white;
+}
+
+.required {
+  position: absolute;
+  top: -17px;
+  right: -5px;
+  color: #e87916;
+  font-size: 16px;
+}
