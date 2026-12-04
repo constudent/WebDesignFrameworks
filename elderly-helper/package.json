@@ -1,0 +1,12 @@
+{
+  "name": "elderly-helper-clean-build",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./styles/app.css -o ./assets/app.css",
+    "watch": "tailwindcss -i ./styles/app.css -o ./assets/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "tailwindcss": "4.3.3"
+  }
+}

@@ -9,6 +9,7 @@
     "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* colours: --color-* makes bg-*, text-*, border-* and the rest */
+  --color-steffo: #f7f2ee;
   --color-paper: #f0eee3;
   --color-ink: #16220e;
   --color-ink-deep: #0a2107;

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@source "../index.html";
+
+@theme {
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-steffo: #f7f2ee;
+  --color-ink: #16220e;
+  --color-green: #54d98c;
+  --color-link: #0b5c2a;
+
+  --text-display: clamp(2.5rem, 1.6rem + 4vw, 5rem);
+}
+
+@layer base {
+  body {
+    margin: 0;
+  }
+}
